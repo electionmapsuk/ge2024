@@ -648,5 +648,6 @@
   "Torfaen": { "party": "LAB", "margin": "Safe" },
   "Vale of Glamorgan": { "party": "LAB", "margin": "Lean" },
   "Wrexham": { "party": "LAB", "margin": "Likely" },
-  "Ynys Mon": { "party": "PLC", "margin": "Tilt" }
+  "Ynys Môn": { "party": "PLC", "margin": "Tilt" }
+
 }
