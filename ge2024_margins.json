@@ -1,4 +1,4 @@
-{
+f{
   "Aldershot": { "party": "LAB", "margin": "Likely" },
   "Aldridge-Brownhills": { "party": "CON", "margin": "Likely" },
   "Altrincham and Sale West": { "party": "LAB", "margin": "Lean" },
@@ -106,7 +106,7 @@
   "Chingford and Woodford Green": { "party": "CON", "margin": "Lean" },
   "Chippenham": { "party": "LDM", "margin": "Safe" },
   "Chipping Barnet": { "party": "LAB", "margin": "Lean" },
-  "Chorley": { "party": "SPKR", "margin": "Lean" },
+  "Chorley": { "party": "SPKR", "margin": "Safe" },
   "Christchurch": { "party": "CON", "margin": "Safe" },
   "Cities of London and Westminster": { "party": "LAB", "margin": "Lean" },
   "City of Durham": { "party": "LAB", "margin": "Safe" },
@@ -651,3 +651,4 @@
   "Ynys Môn": { "party": "PLC", "margin": "Tilt" }
 
 }
+
