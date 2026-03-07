@@ -1,4 +1,4 @@
-f{
+{
   "Aldershot": { "party": "LAB", "margin": "Likely" },
   "Aldridge-Brownhills": { "party": "CON", "margin": "Likely" },
   "Altrincham and Sale West": { "party": "LAB", "margin": "Lean" },
@@ -651,4 +651,5 @@ f{
   "Ynys Môn": { "party": "PLC", "margin": "Tilt" }
 
 }
+
 
